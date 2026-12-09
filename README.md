@@ -58,6 +58,4 @@ yardım alabilirler.
 Nesne Tabanlı Programlama dersi kapsamında
 geliştirilmiştir.
 
-## Lisans (License)
 
-Eğitim amaçlı hazırlanmıştır.
